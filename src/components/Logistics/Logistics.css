@@ -1,0 +1,79 @@
+.logistics {
+  background-color: #1E293B;
+  padding: 96px 0;
+}
+
+.logistics__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 48px;
+}
+
+.logistics-tile {
+  background: #141e2e;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 28px 24px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.logistics-tile:hover {
+  transform: translateY(-3px);
+  border-color: #3B82F6;
+}
+
+.logistics-tile__icon  { font-size: 28px; margin-bottom: 12px; }
+.logistics-tile__title { font-size: 16px; font-weight: 700; color: #ffffff; margin-bottom: 6px; }
+.logistics-tile__val   { font-size: 14px; color: #94A3B8; }
+
+/* Requirements table */
+.logistics__table {
+  margin-top: 56px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #334155;
+}
+
+.logistics__table-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.logistics__th {
+  padding: 16px 28px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.logistics__th--left  { background: rgba(239, 68, 68, 0.1); color: #fca5a5; border-right: 1px solid #334155; }
+.logistics__th--right { background: rgba(16, 185, 129, 0.1); color: #6ee7b7; }
+
+.logistics__table-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid #334155;
+}
+.logistics__table-row--alt .logistics__td {
+  background: rgba(255, 255, 255, 0.015);
+}
+
+.logistics__td {
+  padding: 14px 28px;
+  font-size: 14px;
+}
+.logistics__td--left  { color: #94A3B8; border-right: 1px solid #334155; }
+.logistics__td--right { color: #E2E8F0; }
+.logistics__check     { color: #10B981; font-weight: 700; }
+
+@media (max-width: 768px) {
+  .logistics { padding: 56px 0; }
+  .logistics__grid { grid-template-columns: 1fr 1fr; }
+  .logistics__table-header { grid-template-columns: 1fr; }
+  .logistics__table-row    { grid-template-columns: 1fr; }
+  .logistics__th--left  { border-right: none; border-bottom: 1px solid #334155; }
+  .logistics__td--left  { border-right: none; border-bottom: 1px solid #334155; }
+}
+
+@media (max-width: 480px) {
+  .logistics__grid { grid-template-columns: 1fr; }
+}
