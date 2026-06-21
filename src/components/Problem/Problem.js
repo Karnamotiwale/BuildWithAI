@@ -30,8 +30,8 @@ function Problem() {
             certificate, and still can't build anything independently.
           </p>
           <p>
-            This program is different. In 4 weeks, your child builds{' '}
-            <strong>3 real, live websites from scratch</strong> — using the same tools
+            This program is different. In 2 hours, your child builds{' '}
+            <strong>a real, live portfolio website from scratch</strong> — using the same tools
             professional developers use every day, including AI. Not simulations.
             Not sandboxes. Real things they can show anyone.
           </p>
